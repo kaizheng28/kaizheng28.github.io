@@ -1,6 +1,26 @@
 const PUBLICATIONS = [
     `<li class="pub-item">
         <div class="pub-header">
+            <span class="pub-title">Real-Time Room Boundary Estimation using Stationary mmWave Radars with Minimal Antennas</span>
+            <span class="pub-badge">IEEE TMC</span>
+        </div>
+        <div class="pub-authors"><strong>Kai Zheng</strong>, Priyabrata Parida, Vishnu Vardhan Ratnam, Tao Chen, Hao Chen, Hosik Cho, and Hyun-Cheol Park</div>
+        <div class="pub-venue">IEEE Transactions on Mobile Computing (<strong>TMC</strong>), 2027</div>
+    </li>`,
+    `<li class="pub-item">
+        <div class="pub-header">
+            <span class="pub-title">AutoBLE: Automating BLE Ranging Algorithm Design with Agentic Digital-Twin Optimization</span>
+            <span class="pub-badge">DTWin 2026</span>
+        </div>
+        <div class="pub-authors"><strong>Kai Zheng</strong>, Vishnu V Ratnam, Priyabrata Parida, Hao Chen, Hosik Cho, Hyun-Cheol Park, and Sangyoun Lee</div>
+        <div class="pub-venue">ACM Workshop on Digital Twins over NextG Wireless Networks (<strong>DTwin</strong>), 2026</div>
+        <div class="pub-links">
+            <a href="/paper/dtwin27-autoble.pdf" class="pub-btn"><i class="far fa-file-pdf"></i> PDF</a>
+            <a href="https://doi.org/10.1145/3842434.3844965" class="pub-btn" target="_blank" rel="noopener"><i class="fas fa-external-link-alt"></i> DOI</a>
+        </div>
+    </li>`,
+    `<li class="pub-item">
+        <div class="pub-header">
             <span class="pub-title">FlowForm: Scalable Passive Metasurface Network for mmWave Coverage Expansion</span>
             <span class="pub-badge">SIGCOMM 2026</span>
         </div>

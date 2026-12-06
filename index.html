@@ -713,6 +713,10 @@
             <div class="news-card">
                 <ul class="news-list">
                     <li class="news-item">
+                        <span class="news-date">Dec 2026</span>
+                        <span class="news-text">Our work at Samsung Research, <b>Real-Time Room Boundary Estimation using Stationary mmWave Radars with Minimal Antennas</b>, has been accepted by <span class="news-venue">IEEE TMC</span>.</span>
+                    </li>
+                    <li class="news-item">
                         <span class="news-date">Aug 2026</span>
                         <span class="news-text">Our paper <b>MetaCapsule: Toward In-Vivo Wi-Fi Sensing with a Smart Capsule</b> has been accepted by <span class="news-venue">SenSys 2027</span>.</span>
                     </li>
@@ -742,6 +746,37 @@
                 <h2 class="section-title">Featured Research</h2>
             </div>
             <div class="projects-grid">
+
+                <article class="project-card">
+                    <div class="project-img-wrapper">
+                        <img src="boundsense/boundsense.png" alt="BoundSense">
+                    </div>
+                    <div class="project-body">
+                        <h3>BoundSense: Real-Time Room Boundary Estimation with Minimal-Antenna mmWave Radars</h3>
+                        <p>
+                            Commodity stationary mmWave radars have low angular resolution and suffer from specular wall reflections, making room geometry hard to recover.
+                            BoundSense turns occupant-induced multipath ghost points near reflecting walls into boundary cues, using a lightweight pipeline that builds cross-frame point clouds, accumulates boundary-informative points, and progressively estimates room boundaries in real time.
+                            Implemented on a TI IWRL6432 2T3R radar and evaluated in seven room layouts with adults, children, and dogs, BoundSense produces an initial estimate in as little as 10 s and achieves a mean boundary distance error of 0.44 m.
+                        </p>
+                    </div>
+                </article>
+
+                <article class="project-card">
+                    <div class="project-img-wrapper">
+                        <img src="autoBLE/autoble.png" alt="AutoBLE">
+                    </div>
+                    <div class="project-body">
+                        <h3>AutoBLE: Automating BLE Ranging Algorithm Design with Agentic Digital-Twin Optimization</h3>
+                        <p>
+                            AutoBLE is a hybrid BLE Channel Sounding ranging system that combines physics-informed DSP features with a learned model, optimized through an agentic digital-twin loop that iteratively refines the simulator and model using real-world failure analysis.
+                            On ~16K real measurements (1&ndash;90 m), it achieves 1.515 m MAE and cuts NLOS error by 41.5% versus a chip-vendor implementation.
+                        </p>
+                        <div class="project-links">
+                            <a href="/paper/dtwin27-autoble.pdf" class="pub-btn"><i class="far fa-file-pdf"></i> PDF</a>
+                            <a href="https://doi.org/10.1145/3842434.3844965" class="pub-btn" target="_blank" rel="noopener"><i class="fas fa-external-link-alt"></i> Paper Link</a>
+                        </div>
+                    </div>
+                </article>
 
                 <article class="project-card">
                     <div class="project-img-wrapper">
